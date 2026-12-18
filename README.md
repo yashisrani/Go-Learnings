@@ -2,7 +2,7 @@
 # Go Programming Language
 
 
-# ![GoLang banner](https://granulate.io/wp-content/uploads/2021/02/Golang-Performance.png)
+# ![GoLang banner](https://cujo.com/wp-content/uploads/2023/08/GO_1-1024x266.jpg)
 # What is GoLang ?
 Golang is a statically typed, compiled programming language designed for efficiency, simplicity, and performance. It was created by Google and is known for its concurrency support, fast compilation times, and ease of use. Go is a general-purpose language that emphasizes code clarity and productivity, making it ideal for building modern, scalable software applications.
 
